@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Placement Dashboard - Marwadi University</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy:#0b3b58;
+      --sidebar-red:#ff0008;
+      --bg:#f3f4f6;
+      --card-bg:#ffffff;
+      --muted:#6b7280;
+      --shadow: 0 6px 14px rgba(15,23,42,0.06);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    
+    .topbar{
+      height:48px;
+      background:var(--navy);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      padding:0 20px;
+      gap:20px;
+    }
+    .topbar .brand{
+      font-weight:600;
+      letter-spacing:0.2px;
+    }
+    .topbar .menu-right{
+      margin-left:auto;
+      display:flex;
+      gap:14px;
+      align-items:center;
+      font-size:14px;
+    }
+    .topbar a{ color: #fff; text-decoration:none; font-size:14px; opacity:0.95; }
+
+    
+    .layout{
+      display:flex;
+      min-height:calc(100vh - 48px); 
+    }
+
+    
+    .sidebar{
+      width:160px; 
+      background:var(--sidebar-red);
+      padding:30px 12px;
+      color:#fff;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:flex-start;
+    }
+    .sidebar .logo{
+      font-weight:700;
+      margin-bottom:6px;
+    }
+    .nav-item{
+      font-weight:600;
+      font-size:15px;
+      cursor:pointer;
+      padding:6px 10px;
+      border-radius:6px;
+      color:#fff;
+    }
+    .nav-item:hover{ background: rgba(255,255,255,0.06); }
+
+    
+    .main{
+      flex:1;
+      padding:28px 36px;
+      overflow:auto;
+    }
+    .section-title{
+      font-size:20px;
+      font-weight:700;
+      margin-bottom:18px;
+    }
+
+    
+    .cards{
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    .card{
+      background:var(--card-bg);
+      width:220px;
+      border-radius:10px;
+      padding:14px;
+      box-shadow:var(--shadow);
+      border:1px solid rgba(0,0,0,0.04);
+    }
+    .card .label{
+      font-size:12px;
+      color:var(--muted);
+      font-weight:600;
+      margin-bottom:8px;
+    }
+    .card .name{
+      font-weight:700;
+      margin-bottom:8px;
+    }
+    .card .company{
+      font-size:13px;
+      
+      color:#374151;
+      margin-bottom:6px;
+    }
+    .card .package{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    
+    @media (max-width:700px){
+      .sidebar{
+        width:80px;
+        padding:20px 8px;
+        gap:12px;
+      }
+      .nav-item{ font-size:13px; padding:6px 8px; }
+      .card{ width:180px; }
+      .topbar{ padding:0 12px; }
+      .main{ padding:18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">Marwadi University - Rajkot</div>
+    <div class="menu-right">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+
+  <div class="layout">
+    
+    <aside class="sidebar">
+      <div class="logo">MU</div>
+      <div class="nav-item">Home</div>
+      <div class="nav-item">Placement</div>
+      <div class="nav-item">Recruitment</div>
+      <div class="nav-item">Faculty</div>
+      <div class="nav-item">News</div>
+    </aside>
+
+    <main class="main">
+      <div class="section-title">Recent Placements</div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="label">Profile</div>
+          <div class="name">Harsh Kansagara</div>
+          <div class="company">L&T PVT LTD</div>
+          <div class="package">Package: ₹4.5 LPA</div>
+        </div>
+
+        <div class="card">
+          <div class="label">Profile</div>
+          <div class="name">Shyam Kantesariya</div>
+          <div class="company">TCS</div>
+          <div class="package">Package: ₹3.2 LPA</div>
+        </div>
+
+        
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
